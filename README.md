@@ -11,4 +11,4 @@ I'm an AI engineer in Bengaluru, working on medical AI and LLM inference. I trus
 - **[GPT-2 from scratch](https://github.com/SACHokstack/GPT-2-Inference-Engine-From-Scratch-):** the model in plain PyTorch, with a KV cache tested on the attention layer.
 - **[ORCA-G4](https://github.com/SACHokstack/orca-g4-lesion-detection):** oral lesion screening that runs offline on a phone.
 
-[LinkedIn](https://linkedin.com/in/sachiv-c) · [Hugging Face](https://huggingface.co/sach3v)
+[Website](https://sachiv.xyz) · [LinkedIn](https://linkedin.com/in/sachiv-c) · [Hugging Face](https://huggingface.co/sach3v)
